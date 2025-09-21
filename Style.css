@@ -1,0 +1,17 @@
+.test{
+    display: flex;
+    background-color: green;
+}
+.test div{
+    width: 20%;
+    border: 1px solid red;
+}
+
+img{
+    width: 100%;
+
+}
+div{
+    display: inline;
+}
+
